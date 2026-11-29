@@ -16,8 +16,7 @@ the knot exterior). Its boundary torus is made of two triangles.
 | `minflate.py` | `inflate(tri, frame)` inflates `tri` along `frame`. It adds band tetrahedra, the branch pyramid, crossing tetrahedra and any branch-point crossing. |
 | `meridian_frame.py` | `meridian_frame(tri)` finds a frame for `inflate`. Its first branch is a meridian loop arc, and its second branch is as short as possible. |
 | `meridian_arc.py` | Helper functions. One lists the loop arcs of the vertex link. Another tests whether filling along an arc gives S³, which means the arc is a meridian. |
-| `examples/inflate_knot.py` | Example script you can run from the command line. |
-| `tests/` | Smoke tests, run with pytest. |
+| `tests/` | run with pytest. |
 
 ## Requirements
 
