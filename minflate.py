@@ -300,7 +300,7 @@ def add_crossing(tri, bands, cr):
     return C
 
 
-# ------------------------------------------ branch-point crossings --
+# branch-point crossings analyzer
 #
 # On the branch-point edge, oriented so its head is the branch point, the
 # counterclockwise list of arc ends has 4 u's (the branch ends) and, if a
