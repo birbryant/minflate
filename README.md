@@ -1,4 +1,4 @@
-# inflate
+# minflate
 
 Python tools for [Regina](https://regina-normal.github.io/) 7 that inflate a
 one-cusped ideal triangulation along a two-branch frame, following Jaco and
