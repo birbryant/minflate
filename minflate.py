@@ -14,9 +14,10 @@ Frame must be oriented around the branchpoint in a right hand rule with thumb to
      |
      |   B1
 ---->x----->
+     ^
      |
      |
-     v
+     
 
 * A frame is [[arc, ...,arc], [arc, ..., arc]] (like from meridian_frame);
 * An arc is [i, a, b]: the normal arc in face a (the face bcd opposite
