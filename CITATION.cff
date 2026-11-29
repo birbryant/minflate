@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "JR-inflations"
+authors:
+  - family-names: "Bryant"
+    given-names: "Birch"
+    affiliation: "University of North Alabama"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "0.1.0"
+date-released: "2026-11-29"
+license: MIT
+repository-code: "https://github.com/USERNAME/inflate"
+keywords:
+  - 3-manifolds
+  - ideal triangulations
+  - inflations
+  - Regina
+references:
+  - type: article
+    title: "Inflations of ideal triangulations"
+    authors:
+      - family-names: "Jaco"
+        given-names: "William H."
+      - family-names: "Rubinstein"
+        given-names: "J. Hyam"
+    year: 2013
+    doi: "https://doi.org/10.1016/j.aim.2014.09.001"
+    url: "https://arxiv.org/abs/1302.6921"
