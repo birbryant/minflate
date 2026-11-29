@@ -9,6 +9,8 @@ meridian of the knot.
 The result is a one-vertex triangulation of the compact manifold (for example,
 the knot exterior). Its boundary torus is made of two triangles.
 
+This is intended to be used either in Python or Sage's CLI or within other scripts that use inflations for finding normal surfaces.
+
 ## Contents
 
 | File | Purpose |
@@ -27,21 +29,7 @@ the knot exterior). Its boundary torus is made of two triangles.
 ## Installation
 
 ```bash
-pip install git+https://github.com/USERNAME/inflate.git
-```
-
-To install with SnapPy:
-
-```bash
-pip install "inflate[snappy] @ git+https://github.com/USERNAME/inflate.git"
-```
-
-To work on the code, clone the repository and install it in editable mode:
-
-```bash
-git clone https://github.com/USERNAME/inflate.git
-cd inflate
-pip install -e ".[snappy,test]"
+pip install git+https://github.com/birbryant/minflate.git
 ```
 
 ## Quick start
@@ -62,19 +50,11 @@ print(inflated.size(), inflated.isValid(), inflated.countBoundaryFacets())
 # 10 True 2
 ```
 
-You can also run the example script from the command line:
-
-```bash
-python examples/inflate_knot.py                        # figure-eight knot
-python examples/inflate_knot.py --isosig dLQbcccdero   # 5_2
-python examples/inflate_knot.py --snappy 6_3           # needs SnapPy
-```
-
 ## Conventions
 
 - **`inflate()` modifies the triangulation you pass in.** Copy it first with `regina.Triangulation3(tri)`.
 - Both `meridian_frame()` and `inflate()` call `tri.orient()` first. Frames refer to the labelling of the oriented triangulation.
-- An arc is `[i, a, b]`. It is the normal arc in face `a` (the face opposite vertex `a`) of tetrahedron `i` that cuts off the corner at vertex `b`. The tetrahedron that names an arc is chosen by the right-hand rule, so the name also records which way the arc runs.
+- An arc is `[t, f, v]`. It is the normal arc in face `f` (the face opposite vertex `f`) of tetrahedron `t` that cuts off the corner at vertex `v`. The tetrahedron that names an arc is chosen by the right-hand rule, so the name also records which way the arc runs.
 - A frame is `[branch1, branch2]`, and each branch is a list of arcs. The branches are oriented around the branch point by the right-hand rule, with the thumb pointing into the cusp. The docstring of `minflate.py` has a picture.
 - `meridian_frame()` returns `None` if no loop arc of the vertex link is a meridian.
 - `inflate()` raises `NotImplementedError` if the frame has a crossing configuration it cannot handle yet. Pass `force=True` to inflate anyway.
@@ -99,7 +79,7 @@ on GitHub, which is generated from `CITATION.cff`. Please also cite [JR].
 ## References
 
 [JR] W. Jaco and J. H. Rubinstein, *Inflations of ideal triangulations*,
-[arXiv:1302.6921](https://arxiv.org/abs/1302.6921).
+Advances in Mathematics, 267 (2014) https://doi.org/10.1016/j.aim.2014.09.001.
 
 ## License
 
